@@ -1,0 +1,12 @@
+
+{
+    "name": "linked-list",
+    "version": "1.0.0",
+    "description": "Linked List project for The Odin Project",
+    "type": "module",
+    "main": "main.js",
+    "scripts": {
+        "start": "node main.js"
+    },
+    "license": "MIT"
+}
